@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #101820;
+    color: white;
+}
+
+header {
+    padding: 22px 8%;
+    background: #080d12;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+header h1 span {
+    color: #ff6b00;
+}
+
+header p {
+    color: #aaa;
+    margin-top: 5px;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px 35px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    color: #ff6b00;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #bbb;
+}
+
+.reviews {
+    padding: 30px 8% 60px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.review-card {
+    background: #1c2935;
+    padding: 28px;
+    border-radius: 15px;
+    border: 1px solid #344451;
+    transition: 0.3s;
+}
+
+.review-card:hover {
+    transform: translateY(-7px);
+    border-color: #ff6b00;
+}
+
+.stars {
+    color: #ffb400;
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+.review-card p {
+    color: #ddd;
+    line-height: 1.7;
+}
+
+.review-card h3 {
+    margin-top: 20px;
+}
+
+.review-card span {
+    color: #ff6b00;
+    font-size: 14px;
+}
+
+.review-form-section {
+    max-width: 650px;
+    margin: 20px auto 70px;
+    padding: 35px;
+    background: #1c2935;
+    border-radius: 15px;
+}
+
+.review-form-section h2 {
+    color: #ff6b00;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.review-form-section>p {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+#reviewForm input[type="text"],
+#reviewForm select,
+#reviewForm textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border: 1px solid #465563;
+    border-radius: 8px;
+    background: #101820;
+    color: white;
+    outline: none;
+}
+
+#reviewForm label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.rating input {
+    display: none;
+}
+
+.rating label {
+    color: #777;
+    font-size: 32px;
+    cursor: pointer;
+}
+
+.rating label:hover,
+.rating label:hover~label,
+.rating input:checked~label {
+    color: #ffb400;
+}
+
+#reviewForm textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#reviewForm button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #ff6b00;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#reviewForm button:hover {
+    background: #e65c00;
+}
+
+footer {
+    background: #080d12;
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+}
+
+@media (max-width: 600px) {
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .review-form-section {
+        margin: 20px;
+        padding: 22px;
+    }
+}

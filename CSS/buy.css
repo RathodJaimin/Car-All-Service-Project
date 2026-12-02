@@ -1,0 +1,575 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #F3F5EF;
+    color: #253A36;
+}
+
+/* HEADER */
+
+header {
+    background: #102C2A;
+    color: #F8F5EC;
+    padding: 24px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 3px solid #D6AD60;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 800;
+}
+
+header h1 span {
+    color: #D6AD60;
+}
+
+header p {
+    color: #C5D6CE;
+    letter-spacing: 1px;
+}
+
+/* CAR SECTION */
+
+.car-section {
+    padding: 65px 6%;
+    min-height: 80vh;
+}
+
+.car-section>h2 {
+    text-align: center;
+    font-size: 42px;
+    color: #102C2A;
+}
+
+.subtitle {
+    text-align: center;
+    color: #788C82;
+    margin: 10px 0 45px;
+    font-size: 17px;
+}
+
+/* CAR GRID */
+
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* CAR CARD */
+
+.car-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #DFE8DF;
+    box-shadow: 0 8px 25px rgba(16, 44, 42, 0.08);
+    transition: 0.4s;
+    animation: cardShow 0.7s ease;
+}
+
+.car-card:hover {
+    transform: translateY(-10px);
+    border-color: #D6AD60;
+    box-shadow: 0 18px 40px rgba(16, 44, 42, 0.15);
+}
+
+.car-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.car-card:hover img {
+    transform: scale(1.05);
+}
+
+.car-info {
+    padding: 25px;
+}
+
+.car-info h2 {
+    color: #102C2A;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.car-info p {
+    color: #718078;
+    font-size: 16px;
+    margin-bottom: 13px;
+}
+
+.car-info p strong {
+    color: #253A36;
+}
+
+.car-info .price {
+    color: #B17D2D;
+    font-size: 22px;
+    font-weight: 800;
+    margin-top: 20px;
+}
+
+/* VIEW DETAILS BUTTON */
+
+.view-btn {
+    width: 100%;
+    padding: 16px;
+    margin-top: 15px;
+    background: linear-gradient(135deg, #176B5B, #102C2A);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.view-btn:hover {
+    background: #D6AD60;
+    color: #102C2A;
+    transform: translateY(-3px);
+}
+
+/* FULL DETAILS SCREEN */
+
+.details-screen {
+    display: none;
+    padding: 45px 7%;
+    background: #F3F5EF;
+    min-height: 100vh;
+}
+
+/* BACK BUTTON */
+
+.back-btn {
+    background: #102C2A;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 30px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #176B5B;
+}
+
+/* DETAILS HEADER */
+
+.details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.small-title {
+    color: #176B5B;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.details-header h1 {
+    font-size: 38px;
+    color: #102C2A;
+    margin: 10px 0;
+}
+
+.details-header p {
+    color: #788C82;
+}
+
+/* PRICE BOX */
+
+.price-box {
+    background: #102C2A;
+    padding: 22px 30px;
+    border-radius: 12px;
+    color: white;
+}
+
+.price-box span {
+    color: #D6AD60;
+    font-size: 14px;
+}
+
+.price-box h2 {
+    color: white;
+    font-size: 30px;
+    margin-top: 8px;
+}
+
+/* MAIN CAR IMAGE */
+
+.main-car-image {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* DESCRIPTION */
+
+.description-box {
+    background: white;
+    padding: 28px;
+    margin-top: 25px;
+    border-radius: 12px;
+    border: 1px solid #DFE8DF;
+}
+
+.description-box h2 {
+    color: #176B5B;
+    margin-bottom: 15px;
+}
+
+.description-box p {
+    color: #64756D;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* DETAIL TITLE */
+
+.detail-title {
+    color: #102C2A;
+    font-size: 26px;
+    margin: 35px 0 20px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #D6AD60;
+}
+
+/* SPECIFICATION GRID */
+
+.spec-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.spec-box {
+    background: white;
+    padding: 23px;
+    border: 1px solid #DFE8DF;
+    border-radius: 12px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(16, 44, 42, 0.04);
+}
+
+.spec-box:hover {
+    transform: translateY(-5px);
+    border-color: #176B5B;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.spec-box span {
+    font-size: 14px;
+    color: #788C82;
+}
+
+.spec-box h3 {
+    font-size: 17px;
+    color: #102C2A;
+    margin-top: 9px;
+}
+
+/* FEATURES */
+
+.feature-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.feature-box {
+    background: #E5F1EB;
+    color: #176B5B;
+    padding: 13px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* CONTACT SECTION */
+
+.buy-contact {
+    background: #102C2A;
+    color: white;
+    padding: 30px;
+    margin-top: 40px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.buy-contact h2 {
+    color: #D6AD60;
+    margin-bottom: 10px;
+}
+
+.buy-contact p {
+    color: #C5D6CE;
+}
+
+.buy-contact button {
+    background: #D6AD60;
+    color: #102C2A;
+    padding: 15px 28px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.buy-contact button:hover {
+    background: white;
+}
+
+/* REGISTRATION FORM */
+
+.form-box {
+    width: 100%;
+    max-width: 850px;
+    margin: 60px auto 20px;
+    padding: 40px;
+    background: white;
+    border: 1px solid #D6AD60;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(16, 44, 42, 0.10);
+}
+
+.form-box h2 {
+    text-align: center;
+    color: #102C2A;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.form-box h3 {
+    color: #176B5B;
+    margin-top: 30px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #D6AD60;
+}
+
+#selectedCar {
+    text-align: center;
+    color: #B17D2D;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 15px 0 25px;
+}
+
+/* FORM LABEL */
+
+form label {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    color: #253A36;
+    margin-top: 21px;
+    margin-bottom: 9px;
+}
+
+/* FORM INPUT */
+
+form input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #CEDBD1;
+    border-radius: 9px;
+    background: #FFFFFF;
+    color: #253A36;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+form input:focus {
+    border-color: #176B5B;
+    box-shadow: 0 0 0 4px rgba(23, 107, 91, 0.10);
+}
+
+/* FILE UPLOAD */
+
+form input[type="file"] {
+    padding: 13px;
+    border: 2px dashed #B8CBBF;
+    background: #F2F6F0;
+    cursor: pointer;
+}
+
+form input[type="file"]:hover {
+    border-color: #D6AD60;
+    background: #FFF9EC;
+}
+
+/* SUBMIT BUTTON */
+
+form button {
+    width: 100%;
+    padding: 17px;
+    margin-top: 32px;
+    background: linear-gradient(135deg, #176B5B, #102C2A);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #D6AD60;
+    color: #102C2A;
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+
+footer {
+    background: #102C2A;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 3px solid #D6AD60;
+}
+
+footer h3 {
+    color: #D6AD60;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #C5D6CE;
+    font-size: 15px;
+}
+
+/* ANIMATIONS */
+
+@keyframes cardShow {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SCROLLBAR */
+
+.form-box::-webkit-scrollbar {
+    width: 7px;
+}
+
+.form-box::-webkit-scrollbar-thumb {
+    background: #176B5B;
+    border-radius: 10px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 1000px) {
+
+    .car-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .spec-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 650px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .car-section {
+        padding: 40px 5%;
+    }
+
+    .car-section>h2 {
+        font-size: 30px;
+    }
+
+    .car-container {
+        grid-template-columns: 1fr;
+    }
+
+    .car-card img {
+        height: 230px;
+    }
+
+    .details-screen {
+        padding: 25px 5%;
+    }
+
+    .details-header h1 {
+        font-size: 28px;
+    }
+
+    .main-car-image {
+        height: 230px;
+    }
+
+    .spec-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-box {
+        padding: 25px 18px;
+        margin-top: 40px;
+    }
+
+    .form-box h2 {
+        font-size: 24px;
+    }
+
+    .buy-contact {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .price-box {
+        width: 100%;
+    }
+}
