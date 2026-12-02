@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sell Your Car | AutoSphere</title>
+
+    <link rel="stylesheet" href="../CSS/sell.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Auto<span>Sphere</span></h1>
+        <p>Sell Your Car – Get The Best Value</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Sell Your Car</h2>
+        <p class="subtitle">Fill in your vehicle information below.</p>
+
+        <form id="sellForm">
+
+            <!-- OWNER DETAILS -->
+
+            <h3>01. Owner Information</h3>
+
+            <div class="grid">
+
+                <div class="form-group">
+                    <label>Full Name *</label>
+                    <input type="text" name="ownerName" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Mobile Number *</label>
+                    <input type="tel" name="mobile" pattern="[6-9][0-9]{9}" maxlength="10" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" name="email">
+                </div>
+
+                <div class="form-group">
+                    <label>City *</label>
+                    <input type="text" name="city" required>
+                </div>
+
+                <div class="form-group">
+                    <label>PIN Code *</label>
+                    <input type="text" name="pincode" pattern="[0-9]{6}" maxlength="6" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Owner Type *</label>
+                    <select name="ownerType" required>
+                        <option value="">Select Owner</option>
+                        <option>First Owner</option>
+                        <option>Second Owner</option>
+                        <option>Third Owner</option>
+                        <option>Fourth or More</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <!-- CAR DETAILS -->
+
+            <h3>02. Vehicle Information</h3>
+
+            <div class="grid">
+
+                <div class="form-group">
+                    <label>Car Brand *</label>
+                    <input type="text" name="brand" placeholder="Mahindra, Tata, Hyundai..." required>
+                </div>
+
+                <div class="form-group">
+                    <label>Car Model *</label>
+                    <input type="text" name="model" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Variant</label>
+                    <input type="text" name="variant">
+                </div>
+
+                <div class="form-group">
+                    <label>Manufacturing Year *</label>
+                    <input type="number" name="year" min="1980" max="2026" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Registration Number *</label>
+                    <input type="text" name="registration" placeholder="GJ23AB1234" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Fuel Type *</label>
+                    <select name="fuel" required>
+                        <option value="">Select Fuel</option>
+                        <option>Petrol</option>
+                        <option>Diesel</option>
+                        <option>CNG</option>
+                        <option>Electric</option>
+                        <option>Hybrid</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Transmission *</label>
+                    <select name="transmission" required>
+                        <option value="">Select Transmission</option>
+                        <option>Manual</option>
+                        <option>Automatic</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Total KM Driven *</label>
+                    <input type="number" name="kmDriven" min="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Engine Capacity (CC)</label>
+                    <input type="number" name="engine">
+                </div>
+
+            </div>
+
+            <!-- CAR CONDITION -->
+
+            <h3>03. Vehicle Condition</h3>
+
+            <div class="grid">
+
+                <div class="form-group">
+                    <label>Engine Condition *</label>
+                    <select name="engineCondition" required>
+                        <option value="">Select</option>
+                        <option>Excellent</option>
+                        <option>Good</option>
+                        <option>Average</option>
+                        <option>Needs Repair</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Tyre Condition</label>
+                    <select name="tyreCondition">
+                        <option>Excellent</option>
+                        <option>Good</option>
+                        <option>Average</option>
+                        <option>Needs Replacement</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Accident History *</label>
+                    <select name="accident" required>
+                        <option value="">Select</option>
+                        <option>No</option>
+                        <option>Yes</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Insurance Validity</label>
+                    <input type="date" name="insurance">
+                </div>
+
+                <div class="form-group">
+                    <label>Service History</label>
+                    <select name="service">
+                        <option>Available</option>
+                        <option>Not Available</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Loan on Vehicle?</label>
+                    <select name="loan">
+                        <option>No</option>
+                        <option>Yes</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <!-- PHOTOS -->
+
+            <h3>04. Upload Car Photos</h3>
+
+            <div class="form-group">
+                <label>Upload Car Images (Maximum 10) *</label>
+                <input type="file" id="carImages" accept="image/*" multiple required>
+                <div id="imagePreview" class="preview"></div>
+            </div>
+
+            <!-- DOCUMENTS -->
+
+            <h3>05. Upload Documents</h3>
+
+            <div class="grid">
+
+                <div class="form-group">
+                    <label>RC Book / Smart Card *</label>
+                    <input type="file" name="rc" accept=".jpg,.jpeg,.png,.pdf" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Insurance Copy</label>
+                    <input type="file" name="insuranceFile" accept=".jpg,.jpeg,.png,.pdf">
+                </div>
+
+                <div class="form-group">
+                    <label>PUC Certificate</label>
+                    <input type="file" name="puc" accept=".jpg,.jpeg,.png,.pdf">
+                </div>
+
+                <div class="form-group">
+                    <label>Service Records</label>
+                    <input type="file" name="serviceFile" accept=".jpg,.jpeg,.png,.pdf">
+                </div>
+
+            </div>
+
+            <!-- PRICE -->
+
+            <h3>06. Expected Selling Price</h3>
+
+            <div class="grid">
+
+                <div class="form-group">
+                    <label>Expected Price (₹) *</label>
+                    <input type="number" name="price" min="1" placeholder="850000" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Negotiable?</label>
+                    <select name="negotiable">
+                        <option>Yes</option>
+                        <option>No</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label>Additional Information</label>
+                <textarea name="description" rows="4" placeholder="Tell us more about your car..."></textarea>
+            </div>
+
+            <div class="checkbox">
+                <input type="checkbox" id="agree" required>
+                <label for="agree">
+                    I confirm that the information provided is accurate and I am authorized to sell this vehicle.
+                </label>
+            </div>
+
+            <button type="submit" id="submitBtn">Submit Car Details</button>
+
+        </form>
+
+        <div id="successMessage"></div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 AutoSphere | All Rights Reserved</p>
+    </footer>
+
+    <script src="../JAVA/sell.js"></script>
+
+</body>
+
+</html>

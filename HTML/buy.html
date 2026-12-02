@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AutoSphere - Buy Car</title>
+
+    <link rel="stylesheet" href="../CSS/buy.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Auto<span>Sphere</span></h1>
+        <p>Find Your Perfect Ride</p>
+    </header>
+
+
+    <!-- CAR LISTING SECTION -->
+    <section class="car-section" id="carSection">
+
+        <h2>Available Cars</h2>
+
+        <p class="subtitle">Choose Your Favourite Car</p>
+
+        <div class="car-container" id="carContainer">
+
+            <!-- Cars Display Through JavaScript -->
+
+        </div>
+
+    </section>
+
+
+    <!-- FULL CAR DETAILS SECTION -->
+    <section class="details-screen" id="carDetailsScreen">
+
+        <button class="back-btn" id="backBtn">
+            ← Back to Cars
+        </button>
+
+        <!-- Selected Car Details -->
+        <div id="carDetailsContent"></div>
+
+
+        <!-- REGISTRATION FORM -->
+        <div class="form-box" id="registrationForm">
+
+            <h2>Car Registration Form</h2>
+
+            <p id="selectedCar"></p>
+
+            <form id="bookingForm">
+
+                <h3>Personal Information</h3>
+
+                <label>Full Name</label>
+                <input type="text" id="fullname" placeholder="Enter Full Name" required>
+
+
+                <label>Date Of Birth</label>
+                <input type="date" id="dob" required>
+
+
+                <label>Mobile Number</label>
+                <input type="tel" id="mobile" placeholder="Enter Mobile Number" pattern="[0-9]{10}" maxlength="10"
+                    required>
+
+
+                <h3>Document Verification</h3>
+
+                <label>Upload Driving License</label>
+                <input type="file" id="license" accept=".jpg,.jpeg,.png,.pdf" required>
+
+
+                <label>Aadhaar Card Front</label>
+                <input type="file" id="aadhaarFront" accept=".jpg,.jpeg,.png,.pdf" required>
+
+
+                <label>Aadhaar Card Back</label>
+                <input type="file" id="aadhaarBack" accept=".jpg,.jpeg,.png,.pdf" required>
+
+
+                <label>Passport Size Photo</label>
+                <input type="file" id="passportPhoto" accept=".jpg,.jpeg,.png" required>
+
+
+                <button type="submit">
+                    Submit Registration
+                </button>
+
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>AutoSphere</h3>
+
+        <p>Drive Your Dreams With Us.</p>
+
+    </footer>
+
+
+    <script src="../JAVA/buy.js"></script>
+
+</body>
+
+</html>

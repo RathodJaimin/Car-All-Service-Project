@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Reviews | AutoSphere</title>
+
+    <link rel="stylesheet" href="../CSS/customer.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Auto<span>Sphere</span></h1>
+        <p>Customer Reviews & Feedback</p>
+    </header>
+
+    <section class="hero">
+        <h2>What Our Customers Say</h2>
+        <p>Your feedback helps us improve our services.</p>
+    </section>
+
+    <section class="reviews">
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Excellent experience with AutoSphere. The car booking process was easy."</p>
+            <h3>Rahul Patel</h3>
+            <span>Car Rental Customer</span>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Good service and helpful support. I had a smooth car buying experience."</p>
+            <h3>Meet Shah</h3>
+            <span>Car Buyer</span>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★☆</div>
+            <p>"The team responded properly to my car-selling enquiry."</p>
+            <h3>Priya Desai</h3>
+            <span>Car Seller</span>
+        </div>
+
+    </section>
+
+    <section class="review-form-section">
+
+        <h2>Share Your Experience</h2>
+        <p>We would love to hear your feedback!</p>
+
+        <form id="reviewForm">
+
+            <input type="text" id="name" placeholder="Your Full Name" required>
+
+            <select id="service" required>
+                <option value="">Select Service</option>
+                <option>Car Rental</option>
+                <option>Buy a Car</option>
+                <option>Sell a Car</option>
+                <option>Car Finance</option>
+                <option>Other Finance</option>
+            </select>
+
+            <label>Give Your Rating</label>
+
+            <div class="rating">
+                <input type="radio" name="rating" value="5" id="star5">
+                <label for="star5">★</label>
+
+                <input type="radio" name="rating" value="4" id="star4">
+                <label for="star4">★</label>
+
+                <input type="radio" name="rating" value="3" id="star3">
+                <label for="star3">★</label>
+
+                <input type="radio" name="rating" value="2" id="star2">
+                <label for="star2">★</label>
+
+                <input type="radio" name="rating" value="1" id="star1">
+                <label for="star1">★</label>
+            </div>
+
+            <textarea id="message" placeholder="Write Your Review..." required></textarea>
+
+            <button type="submit">Submit Review</button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>© 2026 AutoSphere. All Rights Reserved.</p>
+    </footer>
+
+    <script src="../JAVA/customer.js"></script>
+
+</body>
+
+</html>

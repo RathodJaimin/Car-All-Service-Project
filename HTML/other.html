@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Other Finance | AutoSphere</title>
+
+    <link rel="stylesheet" href="../CSS/other.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Auto<span>Sphere</span></h1>
+
+        <p>Smart Finance Solutions For Every Journey</p>
+
+    </header>
+
+
+    <section class="hero">
+
+        <h2>Explore Other Finance Services</h2>
+
+        <p>Find the right finance solution for your needs.</p>
+
+    </section>
+
+
+    <div class="container">
+
+        <h2 class="section-title">Our Finance Services</h2>
+
+        <div class="finance-grid">
+
+
+            <div class="finance-card">
+
+                <div class="icon">🏍️</div>
+
+                <h3>Two Wheeler Finance</h3>
+
+                <p>Finance enquiry for bikes and scooters.</p>
+
+                <button onclick="selectFinance('Two Wheeler Finance')">
+                    Apply Now
+                </button>
+
+            </div>
+
+
+            <div class="finance-card">
+
+                <div class="icon">🚚</div>
+
+                <h3>Commercial Vehicle Finance</h3>
+
+                <p>Finance enquiry for trucks, buses and tempos.</p>
+
+                <button onclick="selectFinance('Commercial Vehicle Finance')">
+                    Apply Now
+                </button>
+
+            </div>
+
+
+            <div class="finance-card">
+
+                <div class="icon">🚗</div>
+
+                <h3>Used Vehicle Finance</h3>
+
+                <p>Finance enquiry for pre-owned vehicles.</p>
+
+                <button onclick="selectFinance('Used Vehicle Finance')">
+                    Apply Now
+                </button>
+
+            </div>
+
+
+            <div class="finance-card">
+
+                <div class="icon">💰</div>
+
+                <h3>Vehicle Refinance</h3>
+
+                <p>Enquire about refinancing your existing vehicle loan.</p>
+
+                <button onclick="selectFinance('Vehicle Refinance')">
+                    Apply Now
+                </button>
+
+            </div>
+
+
+            <div class="finance-card">
+
+                <div class="icon">🛺</div>
+
+                <h3>Three Wheeler Finance</h3>
+
+                <p>Finance enquiry for auto rickshaws and e-rickshaws.</p>
+
+                <button onclick="selectFinance('Three Wheeler Finance')">
+                    Apply Now
+                </button>
+
+            </div>
+
+
+            <div class="finance-card">
+
+                <div class="icon">⚡</div>
+
+                <h3>Electric Vehicle Finance</h3>
+
+                <p>Finance enquiry for electric vehicles.</p>
+
+                <button onclick="selectFinance('Electric Vehicle Finance')">
+                    Apply Now
+                </button>
+
+            </div>
+
+
+            <div class="finance-card">
+
+                <div class="icon">🚜</div>
+
+                <h3>Tractor Finance</h3>
+
+                <p>Finance enquiry for new and used tractors.</p>
+
+                <button onclick="selectFinance('Tractor Finance')">
+                    Apply Now
+                </button>
+
+            </div>
+
+
+            <div class="finance-card">
+
+                <div class="icon">🏦</div>
+
+                <h3>Personal Loan Enquiry</h3>
+
+                <p>Submit an enquiry for personal financing.</p>
+
+                <button onclick="selectFinance('Personal Loan Enquiry')">
+                    Apply Now
+                </button>
+
+            </div>
+
+
+            <div class="finance-card">
+
+                <div class="icon">💼</div>
+
+                <h3>Business Loan Enquiry</h3>
+
+                <p>Enquire about financing for your business.</p>
+
+                <button onclick="selectFinance('Business Loan Enquiry')">
+                    Apply Now
+                </button>
+
+            </div>
+
+
+            <div class="finance-card">
+
+                <div class="icon">🔑</div>
+
+                <h3>Loan Against Vehicle</h3>
+
+                <p>Enquire about a loan secured against your vehicle.</p>
+
+                <button onclick="selectFinance('Loan Against Vehicle')">
+                    Apply Now
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- APPLICATION FORM -->
+
+    <section class="application" id="application">
+
+        <h2>Finance Enquiry Form</h2>
+
+        <p>Enter your details to submit a finance enquiry.</p>
+
+
+        <form id="financeForm">
+
+            <label>Selected Finance Service</label>
+
+            <input type="text" id="financeType" name="financeType" readonly required>
+
+
+            <label>Full Name *</label>
+
+            <input type="text" name="name" required>
+
+
+            <label>Mobile Number *</label>
+
+            <input type="tel" name="mobile" pattern="[6-9][0-9]{9}" maxlength="10" required>
+
+
+            <label>Email Address</label>
+
+            <input type="email" name="email">
+
+
+            <label>City *</label>
+
+            <input type="text" name="city" required>
+
+
+            <label>Employment Type *</label>
+
+            <select name="employment" required>
+
+                <option value="">Select Employment</option>
+
+                <option>Salaried</option>
+
+                <option>Self Employed</option>
+
+                <option>Business Owner</option>
+
+                <option>Other</option>
+
+            </select>
+
+
+            <label>Monthly Income (₹)</label>
+
+            <input type="number" name="income" min="0">
+
+
+            <label>Required Loan Amount (₹)</label>
+
+            <input type="number" name="loanAmount" min="0">
+
+
+            <label>Additional Information</label>
+
+            <textarea name="message" rows="4"></textarea>
+
+
+            <div class="agree">
+
+                <input type="checkbox" id="agree" required>
+
+                <label for="agree">
+                    I agree to be contacted regarding this finance enquiry.
+                </label>
+
+            </div>
+
+
+            <button type="submit">
+                Submit Enquiry
+            </button>
+
+        </form>
+
+
+        <div id="successMessage"></div>
+
+    </section>
+
+
+    <footer>
+
+        <h2>AutoSphere</h2>
+
+        <p>One Destination. Every Vehicle Solution.</p>
+
+        <p>© 2026 AutoSphere. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <script src="../JAVA/other.js"></script>
+
+</body>
+
+</html>

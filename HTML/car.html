@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Car Finance | AutoSphere</title>
+
+    <link rel="stylesheet" href="../CSS/car.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Auto<span>Sphere</span></h1>
+        <p>Drive Your Dream Car With Easy Finance</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Car Finance Application</h2>
+        <p class="subtitle">Apply for your car finance enquiry.</p>
+
+        <form id="financeForm">
+
+            <h3>01. Personal Information</h3>
+
+            <div class="grid">
+
+                <div class="form-group">
+                    <label>Full Name *</label>
+                    <input type="text" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Mobile Number *</label>
+                    <input type="tel" name="mobile" pattern="[6-9][0-9]{9}" maxlength="10" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" name="email">
+                </div>
+
+                <div class="form-group">
+                    <label>City *</label>
+                    <input type="text" name="city" required>
+                </div>
+
+            </div>
+
+
+            <h3>02. Employment Information</h3>
+
+            <div class="grid">
+
+                <div class="form-group">
+                    <label>Employment Type *</label>
+
+                    <select name="employment" required>
+                        <option value="">Select Employment</option>
+                        <option>Salaried</option>
+                        <option>Self Employed</option>
+                        <option>Business Owner</option>
+                        <option>Professional</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Monthly Income (₹) *</label>
+                    <input type="number" name="income" min="1" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Company / Business Name</label>
+                    <input type="text" name="company">
+                </div>
+
+            </div>
+
+
+            <h3>03. Vehicle Information</h3>
+
+            <div class="grid">
+
+                <div class="form-group">
+                    <label>Vehicle Type *</label>
+
+                    <select name="vehicleType" required>
+                        <option value="">Select Vehicle</option>
+                        <option>New Car</option>
+                        <option>Used Car</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Car Brand *</label>
+
+                    <select id="carBrand" name="brand" required>
+                        <option value="">Select Brand</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Car Model *</label>
+
+                    <select id="carModel" name="model" required disabled>
+                        <option value="">Select Brand First</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Car Price (₹) *</label>
+                    <input type="number" id="carPrice" name="carPrice" min="1" required>
+                </div>
+
+            </div>
+
+
+            <h3>04. Loan Information</h3>
+
+            <div class="grid">
+
+                <div class="form-group">
+                    <label>Down Payment (₹) *</label>
+
+                    <input type="number" id="downPayment" name="downPayment" min="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Interest Rate (% per year)</label>
+
+                    <input type="number" id="interest" value="9" min="0.1" max="30" step="0.1" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Loan Tenure *</label>
+
+                    <select id="tenure" name="tenure" required>
+                        <option value="12">1 Year</option>
+                        <option value="24">2 Years</option>
+                        <option value="36">3 Years</option>
+                        <option value="48">4 Years</option>
+                        <option value="60">5 Years</option>
+                        <option value="72">6 Years</option>
+                        <option value="84">7 Years</option>
+                    </select>
+                </div>
+
+            </div>
+
+
+            <button type="button" id="calculateBtn">
+                Calculate EMI
+            </button>
+
+
+            <div class="emi-result" id="emiResult">
+
+                <h3>Estimated Finance Details</h3>
+
+                <p>Car Price:
+                    ₹<span id="showPrice">0</span>
+                </p>
+
+                <p>Down Payment:
+                    ₹<span id="showDown">0</span>
+                </p>
+
+                <p>Loan Amount:
+                    ₹<span id="showLoan">0</span>
+                </p>
+
+                <h2>Monthly EMI:
+                    ₹<span id="showEMI">0</span>
+                </h2>
+
+                <p>Total Interest:
+                    ₹<span id="showInterest">0</span>
+                </p>
+
+            </div>
+
+
+            <h3>05. Upload Documents</h3>
+
+            <div class="grid">
+
+                <div class="form-group">
+                    <label>PAN Card</label>
+                    <input type="file" accept=".jpg,.jpeg,.png,.pdf">
+                </div>
+
+                <div class="form-group">
+                    <label>Address Proof</label>
+                    <input type="file" accept=".jpg,.jpeg,.png,.pdf">
+                </div>
+
+                <div class="form-group">
+                    <label>Income Proof</label>
+                    <input type="file" accept=".jpg,.jpeg,.png,.pdf">
+                </div>
+
+                <div class="form-group">
+                    <label>Bank Statement</label>
+                    <input type="file" accept=".jpg,.jpeg,.png,.pdf">
+                </div>
+
+            </div>
+
+
+            <div class="checkbox">
+                <input type="checkbox" id="agree" required>
+
+                <label for="agree">
+                    I agree that AutoSphere may contact me regarding
+                    my finance enquiry.
+                </label>
+            </div>
+
+
+            <button type="submit">
+                Submit Finance Enquiry
+            </button>
+
+        </form>
+
+        <div id="successMessage"></div>
+
+    </div>
+
+
+    <footer>
+        <p>© 2026 AutoSphere | All Rights Reserved</p>
+    </footer>
+
+    <script src="../JAVA/car.js"></script>
+
+</body>
+
+</html>
